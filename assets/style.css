@@ -138,3 +138,9 @@ nav.main a.btn:hover,nav.main a.btn[aria-current=page]{color:#000;background:#ff
 /* two logos in the header (council + NPHC national) */
 .brand{gap:10px}
 @media (max-width:600px){.brand img{width:44px;height:44px}.brand b{font-size:.85rem}.brand small{display:none}}
+
+/* President's message */
+.pres-msg .g2{grid-template-columns:minmax(220px,360px) 1fr;gap:48px;align-items:start}
+.pres-photo img{width:100%;border:1px solid #ddd}
+@media (max-width:760px){.pres-msg .g2{grid-template-columns:1fr}.pres-photo{max-width:300px;margin:0 auto}}
+.officer .photo-img{width:100%;aspect-ratio:1;object-fit:cover;object-position:top;border:1px solid #ddd;margin-bottom:14px}
