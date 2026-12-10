@@ -135,3 +135,6 @@ footer.site li{margin-bottom:6px}
 nav.main a.btn{color:#fff;border:2px solid #000}
 nav.main a.btn:hover,nav.main a.btn[aria-current=page]{color:#000;background:#fff;border-color:#000}
 .date .ph{display:inline-block;background:#333;color:#fff;border-color:#888;font-family:Arial,sans-serif;font-size:.95rem;padding:2px 4px;margin-top:4px}
+/* two logos in the header (council + NPHC national) */
+.brand{gap:10px}
+@media (max-width:600px){.brand img{width:44px;height:44px}.brand b{font-size:.85rem}.brand small{display:none}}
